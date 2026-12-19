@@ -1,3 +1,13 @@
+* {
+    box-sizing: border-box;
+}
+
+.card {
+    padding: 24px;
+    margin: 0 auto 24px;
+}
+
+
 body {
     font-family: "Poppins", sans-serif;
     background-color: #faf6f1;
